@@ -1,5 +1,5 @@
-FROM hetsh/alpine:20260805-14
-ARG LAST_UPGRADE="2026-11-29T09:25:42+01:00"
+FROM hetsh/alpine:20261128-1
+ARG LAST_UPGRADE="2026-12-13T16:12:29+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		ca-certificates=20261020-r0
