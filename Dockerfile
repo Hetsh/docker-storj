@@ -1,11 +1,11 @@
-FROM hetsh/alpine:20261128-1
-ARG LAST_UPGRADE="2026-12-13T16:12:29+01:00"
+FROM hetsh/alpine:20261128-2
+ARG LAST_UPGRADE="2026-12-20T13:29:56+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		ca-certificates=20261020-r0
 
 # Installation
-ARG APP_VERSION=1.167.1
+ARG APP_VERSION=1.168.0
 # ToDo: switch to ADD once .zip archives are supported
 # ADD --unpack=true "https://github.com/storj/storj/releases/download/v$APP_VERSION/storagenode_linux_amd64.zip" "/usr/bin/"
 ARG BASE_URL="https://github.com/storj/storj/releases/download/v$APP_VERSION"
